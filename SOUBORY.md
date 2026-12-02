@@ -60,9 +60,9 @@ Fotky, dokumenty a favicona se zatím načítají ze starého webu (baumatherolt
 
 | Soubor | Kde je na starém webu |
 |---|---|
-| `Cenik-2026.pdf` | https://baumatheroltice.cz/wp-content/uploads/2026/01/Cenik-2026.pdf |
+| `Cenik-2027.pdf` | nový ceník platný od 1. 1. 2027, vygenerovaný z dodaného .docx |
 | `Provozni-rad-bazenu-FINAL-2023.docx` | https://baumatheroltice.cz/wp-content/uploads/2025/04/Provozni-rad-bazenu-FINAL-2023.docx |
-| `Ubytovaci-rad-2026.docx` | https://baumatheroltice.cz/wp-content/uploads/2026/01/Ubytovaci-rad-2026.docx |
+| `Ubytovaci-rad-2027.docx` | ubytovací řád 2027 dodaný provozovatelem |
 
 ## Formát
 

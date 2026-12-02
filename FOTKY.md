@@ -117,11 +117,13 @@ Spusť `python3 build.py`. Když některá fotka chybí nebo má jinak napsaný 
 
 ## Dokumenty
 
-Ceník a řády zatím odkazují na starý web. Než ho vypneš, nahraj do `assets/docs/` tyto soubory se stejnými názvy a v `build.py` přepni `MISTNI_DOKUMENTY = True`:
+Ceník a řády jsou v repu v `assets/docs/` (`build.py` má `MISTNI_DOKUMENTY = True`):
 
-- `Cenik-2026.pdf` (https://baumatheroltice.cz/wp-content/uploads/2026/01/Cenik-2026.pdf)
-- `Ubytovaci-rad-2026.docx` (https://baumatheroltice.cz/wp-content/uploads/2026/01/Ubytovaci-rad-2026.docx)
-- `Provozni-rad-bazenu-FINAL-2023.docx` (https://baumatheroltice.cz/wp-content/uploads/2025/04/Provozni-rad-bazenu-FINAL-2023.docx)
+- `Cenik-2027.pdf` (platný od 1. 1. 2027)
+- `Ubytovaci-rad-2027.docx`
+- `Provozni-rad-bazenu-FINAL-2023.docx`
+
+Nový ročník ceníku: nahraj PDF do `assets/docs/` pod názvem `Cenik-<rok>.pdf`, přepiš odkazy v `_sablony/cenik.html`, `_sablony/en/cenik.html` a v obou patičkách, a sruč ceny na stránkách Ceník, Ubytování a Úvod. Dodá-li provozovatel ceník jen ve Wordu, PDF z něj udělá `soffice --headless --convert-to pdf soubor.docx`.
 
 ## Logo a favicona
 

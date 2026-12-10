@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-09",
+  "aktualizovano": "2026-12-10",
   "terminy": {
     "2027-05-14": "obsazeno",
     "2027-05-15": "obsazeno",
@@ -10,6 +10,9 @@
     "2027-05-28": "castecne",
     "2027-05-29": "castecne",
     "2027-05-30": "castecne",
+    "2027-06-04": "obsazeno",
+    "2027-06-05": "obsazeno",
+    "2027-06-06": "obsazeno",
     "2027-06-07": "obsazeno",
     "2027-06-08": "obsazeno",
     "2027-06-09": "obsazeno",
@@ -17,6 +20,9 @@
     "2027-06-11": "obsazeno",
     "2027-06-12": "castecne",
     "2027-06-13": "castecne",
+    "2027-06-18": "obsazeno",
+    "2027-06-19": "obsazeno",
+    "2027-06-20": "obsazeno",
     "2027-06-24": "castecne",
     "2027-06-25": "obsazeno",
     "2027-06-26": "obsazeno",
@@ -116,6 +122,12 @@
       "stav": "castecne"
     },
     {
+      "od": "2027-06-04",
+      "do": "2027-06-06",
+      "nazev": "Svatba",
+      "stav": "obsazeno"
+    },
+    {
       "od": "2027-06-07",
       "do": "2027-06-11",
       "nazev": "Škola CoLibri",
@@ -132,6 +144,12 @@
       "do": "2027-06-13",
       "nazev": "Volejbalisti",
       "stav": "castecne"
+    },
+    {
+      "od": "2027-06-18",
+      "do": "2027-06-20",
+      "nazev": "Stavba",
+      "stav": "obsazeno"
     },
     {
       "od": "2027-06-24",

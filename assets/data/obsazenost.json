@@ -1,6 +1,7 @@
 {
-  "aktualizovano": "2026-12-15",
+  "aktualizovano": "2026-12-16",
   "terminy": {
+    "2026-12-20": "castecne",
     "2027-05-14": "obsazeno",
     "2027-05-15": "obsazeno",
     "2027-05-16": "obsazeno",
@@ -103,6 +104,12 @@
     "2027-09-19": "obsazeno"
   },
   "akce": [
+    {
+      "od": "2026-12-20",
+      "do": "2026-12-20",
+      "nazev": "Posilka a kino",
+      "stav": "castecne"
+    },
     {
       "od": "2027-05-14",
       "do": "2027-05-16",
